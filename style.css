@@ -1,0 +1,13 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+header {
+  justify-content: space-around;
+  align-items: center;
+  display: flex;
+  border: solid;
+  height: 10vh;
+}/*# sourceMappingURL=style.css.map */

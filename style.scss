@@ -1,0 +1,15 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    //justify-content: space-between ; //alinha o primeiro item no comeco e o ultimo no final separados igualmente
+justify-content: space-around;
+align-items: center;
+    display: flex;
+    border: solid;
+    height: 10vh;
+
+}
