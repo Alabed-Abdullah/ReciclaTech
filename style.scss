@@ -1,22 +1,117 @@
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    text-decoration: none;
+    font-family: "DM Serif Display", serif;
 }
 
 header {
     //justify-content: space-between ; //alinha o primeiro item no comeco e o ultimo no final separados igualmente
-justify-content: space-around;
-align-items: center;
+    justify-content: space-around;
+    align-items: center;
     display: flex;
-    border: solid;
+    border: solid #B4AEAE 1px;
     height: 10vh;
 
+    nav {
+        height: 10vh;
+        width: 35%;
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        text-decoration: none;
+        color: #4B5563;
+
+        a {
+            color: #4B5563;
+            text-decoration: none;
+            font-size: 1.5rem;
+            
+
+        }
+    }
 }
-nav{
-    height: 10vh;
-    width: 40%;
+
+
+.btnverdeheader {
+    background-color: #21c05c;
+    padding: 20px;
+    border-radius: 6px;
+    color: #ffffff;
+
+
+}
+
+.caixalogo {
     display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 15%;
+
+    h1 {
+        color: #1F2937;
+        font-size: 2.5rem;
+
+    }
+}
+
+.apresentacao {
+    height: 50vh;
+    width: 50%;
+    border: solid;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.produtosDisponiveis {
     align-items: center;
     justify-content: space-around;
+    display: flex;
+    height: 80vh;
+
+    article {
+        border: solid #16a34a;
+        width: 18%;
+        height: 50vh;
+        // flex-direction:row ;
+        flex-direction: column;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        img {
+            width: 100%;
+        }
+
+        button {
+            margin-bottom: 2rem;
+            padding: 1rem;
+        }
+
+        p {
+            width: 90%;
+            text-align: center;
+        }
+
+    }
+
 }
