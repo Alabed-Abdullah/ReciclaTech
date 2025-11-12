@@ -5,8 +5,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Sansita+Swashed:wght@300..900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Sansita+Swashed:wght@300..900&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="style.css">
     <title>Recicla Tech</title>
 </head>
@@ -34,61 +36,178 @@
             <h2>Dê uma segunda vida aos seus eletrônicos!</h2>
             <p>Conectamos pessoas que querem doar eletrônicos em bom estado com quem precisa deles. Simples, gratuito e
                 sustentável!</p>
-            <button>Quero doar</button>
-            <button>Quero Adquirir </button>
+                <div class="botoes">
+            <button class="btnquerodoar">Quero Doar <img src="assets/Frame.png" alt="Caixa de Presente"> </button>
+            <button class="btnqueroadquirir">Quero Adquirir   <img src="assets/Vector1.png" alt="Coração"></button>
+            </div>
+            <div class="imgem"> <img src="assets/Reciclatechimg.png" alt="ícone de reciclagem"> </div>
         </section>
 
 
+  
 
 
 
 
+        <section class="dados">
+            <div>
+                <h2>2.5k+</h2>
+                <p>Eletrônicos doados</p>
+            </div>
+            <div>
+                <h2>1.8k+</h2>
+                <p>Famílias beneficiadas</p>
+            </div>
+            <div>
+                <h2>95%</h2>
+                <p>Satisfação dos usuários</p>
+            </div>
+        </section>
 
 
+        <section class="comofunciona">
+            <h1>Como funciona?</h1>
+            <h3>É mais fácil que trocar a pilha do controle!</h3>
+        
+            <div class="doadores">
+                <div class="icone-titulo">
+                    <img src="assets/Doadores.png" alt="Ícone ilustrando doação">
+                    <h3>Para Doadores</h3>
+        
+                </div>
+        
+                <p>Transforme seu "lixo eletrônico" no tesouro de alguém</p>
+                <ul>
+                    <li>Cadastre seu eletrônico</li>
+                    <li>Aguarde o match</li>
+                    <li>Combine a entrega</li>
+                </ul>
+        
+            </div>
 
+            <div class="adquirentes">
+                <img src="assets/Adquirentes.png" alt="Ícone ilustrando Adquirentes">
+                <h3>Para Adquirentes</h3>
+                <p>Encontre o eletrônico dos seus sonhos de graça</p>
+                <ul>
+                    <li>Explore os itens </li>
+                    <li>Demonstre interesse</li>
+                    <li>Receba seu novo gadget</li>
+                </ul>
 
+            </div>
 
+        </section> 
 
         <section class="produtosDisponiveis">
+
+            <h2>Produtos disponiveis </h2>
+            <p>Categorias mais populares</p>
             <article>
-                <img src="https://m.media-amazon.com/images/I/51olNZRjn+L.jpg" alt="Fone de ouvido JBL">
-                <h3>Fones de ouvido</h3>
-                <p>Fones em otimo estado, prontos para uso.</p>
-                <button>Quero Adquirir</button>
+                <img src="assets/fone JBL.jpg" alt="Fone de ouvido JBL">
+                <h3>Fones</h3>
+                <p>Fones em ótimo estado, prontos pra uso.</p>
+                <button class="botaoprodutos">Quero adquirir</button>
             </article>
 
             <article>
-                <img src="https://http2.mlstatic.com/D_NQ_NP_618141-MLU76378990682_052024-F.jpg"
-                    alt="Imagem de notebook">
+                <img src="assets/notebook.jpg" alt="Imagem de notebook">
                 <h3>Notebooks</h3>
-                <p>Notebooks funcionando direitinho, prontos para você usar.</p>
-                <button>Quero adquirir</button>
+                <p>Notebooks funcionando direitinho, prontos pra você usar.</p>
+                <button class="botaoprodutos">Quero adquirir</button>
             </article>
 
             <article>
-                <img src="https://cdn.mos.cms.futurecdn.net/M4nigVN3vvA5EEnNX9atxY-1200-80.jpg"
-                    alt="Imagem de smartfones">
+                <img src="assets/celulares.jpg" alt="Imagem de smartfones">
                 <h3>Smartphones</h3>
-                <p>Celulares em ótimo estado, prontos para você usar.</p>
-                <button>Quero adquirir</button>
+                <p>Celulares em ótimo estado, prontos pra uma nova jornada.</p>
+                <button class="botaoprodutos">Quero adquirir</button>
             </article>
 
 
         </section>
 
 
+        <section class="avaliacoes">
+            <h2>O que o pessoal tá falando?</h2>
+            <h3>Histórias reais de quem já usou</h3>
 
 
 
+            <article class="doador">
+                <img src="assets/star.png" alt="Avaliação de 5 Estrelas">
+                <p>"Doei meu notebook antigo e em 2 dias já tinha alguém interessado! Ver a felicidade do estudante que
+                    recebeu não tem preço!"</p>
+                    <div class="identificacao">
+                <h5 class="nome">João Santos</h5>
+                <h5>Doador</h5>
+                </div>
+            </article>
 
+
+            <article class="adquirente">
+                <img src="assets/star.png" alt="Avaliação de 5 Estrelas">
+                <p>"Consegui um iPhone 12 em perfeito estado! A dona anterior cuidou super bem. Economizei uma grana e
+                    ainda ajudei o meio ambiente!"</p>
+                <div class="identificacao">
+                    <h5 class="nome">Maria Silva</h5>
+                    <h5>Adquirente</h5>
+                </div>
+
+            </article>
+
+
+
+            <article class="usuariaativa">
+                <img src="assets/star.png" alt="Avaliação de 5 Estrelas">
+                <p>"Plataforma incrível! Já doei 3 itens e adquiri 2. A comunidade é super respeitosa e o processo é
+                    muito fácil!"</p>
+                    <div class="identificacao">
+                <h5 class="nome">Ana Costa</h5>
+                <h5>Usuária ativa</h5>
+                </div>
+            </article>
+
+        </section>
+
+
+        <section class="chamadadeacao">
+            <h1>Pronto para fazer a diferença?</h1>
+            <h3>Junte-se à nossa comunidade e ajude a criar um mundo mais sustentável, um eletrônico de cada vez!</h3>
+            <div class="botoeschamada">
+                <button class="btnprimario">Começar Agora</button>
+                <button class="btnsecundario">Saber Mais</button>
+            </div>
+
+        </section>
 
 
 
     </main>
 
 
+    <!--<footer>
+        <div class="logofooter">
+            <img src="assets/iconereciclagem.png" alt="logo da Recicla Tech">
+            <h2>ReciclaTech</h2>
+        </div>
 
+        <div class="sobre">
+            <p>Conectando pessoas através da sustentabilidade e tecnologia.</p>
+        </div>
 
+        <div class="redes">
+            <h2>Redes Sociais</h2>
+            <p>Siga-nos para novidades e dicas de sustentabilidade!</p>
+            <img src="assets/facebook.png" alt="Icone do Facebbok">
+            <img src="assets/email.png" alt="Icone do Gmail">
+            <img src="assets/Twitter.png" alt="Icone do Twitter">
+        </div>
+
+        <div class="copy">
+            &copy; 2025 ReciclaTech. Todos os direitos reservados. Feito com 💚 para um mundo melhor.
+        </div>
+    </footer>-->
 
 </body>
 
